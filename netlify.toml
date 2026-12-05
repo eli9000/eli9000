@@ -1,0 +1,13 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = ""
+  publish = "."
+
+# Netlify auto-redirects only the www alias to the primary domain.
+# This rule sends the old GitHub Pages hostname to the apex.
+[[redirects]]
+  from = "https://site.eli9000.com/*"
+  to = "https://eli9000.com/:splat"
+  status = 301
+  force = true
